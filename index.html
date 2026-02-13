@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Sumi | From Kushagra</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;500;600&family=Pacifico&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="phone-container">
+        
+        <div class="progress-bar">
+            <div class="progress-fill" id="progress-fill"></div>
+        </div>
+
+        <div id="page-1" class="screen active">
+            <div class="content-center">
+                <div class="neon-circle">
+                    <span class="emoji-bounce">💌</span>
+                </div>
+                <h1 class="title-pink">SUMI <span class="heartbeat">❤️</span> <span class="eye">🧿</span></h1>
+                <p class="subtitle">Official Bestie App</p>
+                <div class="sender-badge">From: Kushagra 🐧</div>
+                <button class="btn-pink" onclick="nextPage()">Open Surprise ✨</button>
+            </div>
+        </div>
+
+        <div id="page-2" class="screen hidden">
+            <h2 class="header-text">Hey Bestie! 👋</h2>
+            <div class="text-card">
+                <p>
+                    So, it's been <strong>6 months</strong>.
+                    <br><br>
+                    6 months of chaos, 6 months of listening to my nonsense, and 6 months of you being the absolute best.
+                </p>
+            </div>
+            <button class="btn-outline" onclick="nextPage()">Keep Going ➡️</button>
+        </div>
+
+        <div id="page-3" class="screen hidden">
+            <div class="icon-big">🦋</div>
+            <h2 class="header-text">The Vibe Check</h2>
+            <div class="list-container">
+                <div class="list-item">✅ Matching Energy</div>
+                <div class="list-item">✅ Unpaid Therapist</div>
+                <div class="list-item">✅ 10/10 Drama Listeners</div>
+            </div>
+            <button class="btn-pink" onclick="nextPage()">Next Page ➡️</button>
+        </div>
+
+        <div id="page-4" class="screen hidden">
+            <h2 class="header-text">Pick a Card 🃏</h2>
+            <p class="tiny-text">Tap to reveal the truth:</p>
+            
+            <div class="card-grid">
+                <button class="glass-card" onclick="openPopup('support')">
+                    <span class="card-icon">🛡️</span>
+                    <span>Support</span>
+                </button>
+                <button class="glass-card" onclick="openPopup('happiness')">
+                    <span class="card-icon">✨</span>
+                    <span>Happiness</span>
+                </button>
+                <button class="glass-card" onclick="openPopup('bond')">
+                    <span class="card-icon">🤞</span>
+                    <span>Our Bond</span>
+                </button>
+            </div>
+            
+            <button class="btn-outline" style="margin-top: 30px;" onclick="nextPage()">Done Reading? ➡️</button>
+        </div>
+
+        <div id="page-5" class="screen hidden">
+            <h2 class="header-text">Our Stats 📊</h2>
+            <div class="stats-box">
+                <div class="stat-row">
+                    <span>😂 Laughs:</span>
+                    <span class="pink-text">Infinite</span>
+                </div>
+                <div class="stat-row">
+                    <span>🤐 Secrets:</span>
+                    <span class="pink-text">Locked</span>
+                </div>
+                <div class="stat-row">
+                    <span>⚡ Energy:</span>
+                    <span class="pink-text">Chaotic</span>
+                </div>
+            </div>
+            <button class="btn-pink" onclick="nextPage()">Next ➡️</button>
+        </div>
+
+        <div id="page-6" class="screen hidden">
+            <div class="icon-big">💎</div>
+            <h2 class="header-text">You're a Gem</h2>
+            <div class="text-card">
+                <p>
+                    I don't say this enough, but I'm genuinely happy I got you. You make the bad days bearable and the good days even better.
+                </p>
+            </div>
+            <button class="btn-outline" onclick="nextPage()">Almost There ➡️</button>
+        </div>
+
+        <div id="page-7" class="screen hidden">
+            <div class="icon-big">🧸</div>
+            <h2 class="header-text">Thank You</h2>
+            <div class="text-card">
+                <p>
+                    For being patient with me. <br>
+                    For understanding me without words.<br>
+                    For simply being <strong>Sumi</strong>.
+                </p>
+            </div>
+            <button class="btn-pink" onclick="nextPage()">Final Page ➡️</button>
+        </div>
+
+        <div id="page-8" class="screen hidden">
+            <div class="content-center">
+                <h1 class="title-pink">My Promise 🤞</h1>
+                <div class="text-card">
+                    <p>
+                        I promise to always be your #1 Fan, your 3 AM friend, and your support system.
+                        <br><br>
+                        <strong>Happy Valentine's Day, Bestie!</strong>
+                    </p>
+                </div>
+                <div class="sender-badge" style="margin-top: 20px;">- Your Friend, Kushagra</div>
+                <button class="btn-reset" onclick="resetApp()">Replay ↺</button>
+            </div>
+        </div>
+
+        <div id="popup-overlay" class="overlay hidden" onclick="closePopup()">
+            <div class="popup-box" onclick="event.stopPropagation()">
+                <div id="popup-icon" class="popup-icon-large">❤️</div>
+                <h3 id="popup-title">Title</h3>
+                <p id="popup-text">Text...</p>
+                <button class="btn-close" onclick="closePopup()">Close x</button>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,314 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Fredoka', sans-serif;
+    /* Soft dark background for the page */
+    background-color: #1a1a1a; 
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* PHONE CONTAINER - BLACK & PINK THEME */
+.phone-container {
+    width: 100%;
+    max-width: 380px;
+    height: 750px;
+    max-height: 95vh;
+    background-color: #000000; /* Pure Black Phone */
+    border: 4px solid #ffc2d1; /* Baby Pink Border */
+    border-radius: 35px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 0 20px rgba(255, 194, 209, 0.4);
+    color: white;
+}
+
+/* PROGRESS BAR */
+.progress-bar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    background: #333;
+    z-index: 10;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 12%; /* Starts at 1/8 */
+    background: #ffc2d1; /* Baby Pink */
+    transition: width 0.3s ease;
+    box-shadow: 0 0 10px #ffc2d1;
+}
+
+/* SCREENS */
+.screen {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.4s ease, opacity 0.4s ease;
+    background: radial-gradient(circle at top, #1a1a1a, #000000);
+}
+
+.active {
+    transform: translateX(0);
+    opacity: 1;
+    z-index: 2;
+}
+
+.hidden {
+    transform: translateX(100%);
+    opacity: 0;
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* TYPOGRAPHY & ELEMENTS */
+.title-pink {
+    font-family: 'Pacifico', cursive;
+    font-size: 2.5rem;
+    color: #ffc2d1; /* Baby Pink */
+    text-shadow: 0 0 10px rgba(255, 194, 209, 0.5);
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.header-text {
+    color: #ffc2d1;
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.subtitle {
+    color: #ccc;
+    margin-bottom: 20px;
+}
+
+.tiny-text {
+    color: #888;
+    margin-bottom: 15px;
+}
+
+.sender-badge {
+    background: #333;
+    color: #ffc2d1;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    border: 1px solid #ffc2d1;
+    margin-bottom: 30px;
+}
+
+/* TEXT CARDS */
+.text-card {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border-radius: 15px;
+    border-left: 3px solid #ffc2d1;
+    text-align: center;
+    line-height: 1.6;
+    color: #eee;
+    width: 100%;
+}
+
+/* LISTS & STATS */
+.list-container, .stats-box {
+    width: 100%;
+    text-align: left;
+}
+
+.list-item, .stat-row {
+    background: rgba(255, 194, 209, 0.1);
+    margin-bottom: 10px;
+    padding: 12px;
+    border-radius: 10px;
+    color: white;
+    font-weight: 500;
+}
+
+.stat-row {
+    display: flex;
+    justify-content: space-between;
+}
+
+.pink-text {
+    color: #ffc2d1;
+    font-weight: bold;
+}
+
+/* ICONS */
+.icon-big {
+    font-size: 4rem;
+    margin-bottom: 15px;
+    animation: float 3s infinite ease-in-out;
+}
+
+.neon-circle {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 2px solid #ffc2d1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+    box-shadow: 0 0 15px #ffc2d1;
+}
+
+.emoji-bounce {
+    font-size: 3rem;
+    animation: bounce 1.5s infinite;
+}
+
+/* BUTTONS */
+.btn-pink {
+    background: #ffc2d1;
+    color: #000;
+    border: none;
+    padding: 14px 30px;
+    border-radius: 30px;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-top: 25px;
+    box-shadow: 0 0 10px rgba(255, 194, 209, 0.3);
+    transition: transform 0.2s;
+}
+
+.btn-outline {
+    background: transparent;
+    border: 2px solid #ffc2d1;
+    color: #ffc2d1;
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.btn-reset {
+    background: #333;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+/* CARD GRID (Page 4) */
+.card-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+}
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 194, 209, 0.3);
+    padding: 15px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: white;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.glass-card:hover {
+    background: rgba(255, 194, 209, 0.2);
+}
+
+/* POPUP */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.85);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+    backdrop-filter: blur(5px);
+}
+
+.popup-box {
+    background: #000;
+    border: 2px solid #ffc2d1;
+    width: 85%;
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(255, 194, 209, 0.2);
+    animation: popIn 0.3s ease;
+}
+
+.popup-box h3 {
+    color: #ffc2d1;
+    font-family: 'Pacifico', cursive;
+    margin-bottom: 10px;
+    font-size: 1.5rem;
+}
+
+.popup-box p {
+    color: #ddd;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.popup-icon-large {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.btn-close {
+    background: #333;
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+/* UTILS */
+.heartbeat { animation: beat 1s infinite; }
+.float { animation: float 3s infinite; }
+
+@keyframes bounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+@keyframes beat { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.2); } }
+@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+@keyframes popIn { from { transform: scale(0.8); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+
+.content-center {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    height: 100%;
+}
